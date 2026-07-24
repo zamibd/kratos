@@ -6,7 +6,7 @@
   },
   "prettier": "ory-prettier-styles",
   "dependencies": {
-    "@openapitools/openapi-generator-cli": "2.25.2",
+    "@openapitools/openapi-generator-cli": "2.40.1",
     "yamljs": "0.3.0"
   },
   "devDependencies": {
